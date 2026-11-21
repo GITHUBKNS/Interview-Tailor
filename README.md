@@ -1,20 +1,19 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Interview Tailor
 
-# Run and deploy your AI Studio app
+An AI-assisted interview practice app that uses résumé and job context to guide preparation. The React interface includes a fit snapshot, a story bank, and a chat workspace. The Express server extracts text from PDF and DOCX uploads and retrieves content from URLs.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/235fa8be-339e-4224-b881-28d4d032222b
+Use Node.js 22. Run these commands from the repository root.
 
-## Run Locally
+```sh
+npm ci
+cp .env.example .env.local
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Set `GEMINI_API_KEY` in `.env.local` before starting the app, then open [localhost:3000](http://localhost:3000). Use sample documents for testing. Vite embeds the Gemini key in the client bundle, so keep this configuration local.
 
+Use `npm run lint` for the TypeScript check and `npm run build` for the frontend bundle. The Express process handles document and URL endpoints.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+[Open in AI Studio](https://ai.studio/apps/235fa8be-339e-4224-b881-28d4d032222b)
